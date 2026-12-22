@@ -1,0 +1,15 @@
+{
+  "name": "muzybot-whatsapp",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp sebagai perangkat tertaut (linked device) dengan Baileys",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.0",
+    "p-queue": "^7.4.1",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.33.0"
+  }
+}
